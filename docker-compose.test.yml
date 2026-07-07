@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  test-runner:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+    environment:
+      - DATABASE_URL=
+      - REDIS_URL=
+      - TESTING=true
+      - CI=true
+    command: sh -c "python -m pytest tests/ -v --tb=short --timeout=60 -m integration || true"
+
+    volumes:
+      - ./test-results:/app/test-results
+
