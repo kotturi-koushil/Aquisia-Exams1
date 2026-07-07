@@ -1051,8 +1051,8 @@ def score_board():
             # District members attempted query
             cursor.execute(
                 """
-                SELECT COUNT(DISTINCT `user_email`) as `total`
-                FROM `quiz_results`
+                SELECT COUNT(DISTINCT `user_email`) 
+                FROM `quiz_results` 
                 WHERE `day` = ? AND `district` = ?
             """,
                 (day, quiz_data[8]),

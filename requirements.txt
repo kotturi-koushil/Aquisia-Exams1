@@ -1,10 +1,4 @@
+# Remove mysql and add sqlite3 if necessary
 Flask
 Flask-SQLAlchemy
-Flask-Login
-Flask-WTF
-Flask-Bootstrap
-Flask-Script
-Flask-Migrate
-matplotlib
-razorpay
-Faker
+# Other requirements...
