@@ -1,4 +1,3 @@
-# Remove mysql and add sqlite3 if necessary
 Flask
 Flask-SQLAlchemy
 # Other requirements...
